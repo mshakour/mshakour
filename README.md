@@ -1,25 +1,17 @@
-<!-- Greeting -->
-# Hey there! :wave:
+# Hi, I’m Mohamed Abdelshakour 👋
 
-<!--Introduction -->
-I'm Mohamed Abdel-Shakour! I'm kick starting my journey as **ML/AI Engineer**, looking to solve **real-world problems**. I'm passionate about creating machine learning models to solve real problem and tools to help people, and **building a community**.
-<br>
+Architect, AI researcher, and founder of **[mnml.ai](https://mnml.ai)**.
 
-<!-- Your badges -->
-[![Linkedin](https://img.shields.io/badge/-mshakour-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/mshakour)
+I build AI tools that help architects and designers explore ideas, visualize spaces, and rethink how they design.
 
+I'm also an Assistant Professor of Architecture at Galala University, exploring how AI is shaping architectural practice and education.
 
-<!-- Profile View Count and GitStats -->
-![](https://komarev.com/ghpvc/?username=mshakour&style=flat)
-[![Github](https://img.shields.io/badge/-mshakour-black?style=flat&labelColor=black&logo=github&logoColor=white)](https://gitstats.me/mshakour)
+### Currently working on
 
+- AI-powered architectural design and visualization
+- Agentic AI for architectural workflows
+- Integrating AI into architectural education
 
-### 💼  Things that I'm currently working on: 
-* Learning advanced Machine Learning algorithms
-* Implementing ML techniques in architecture
-
-
-
-----
-
-Last Edited on: 22/10/2022
+[![mnml.ai](https://img.shields.io/badge/mnml.ai-155EEF?style=flat)](https://mnml.ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/mshakour)
+![Profile views](https://komarev.com/ghpvc/?username=mshakour&style=flat)
